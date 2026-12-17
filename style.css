@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Press+Start+2P&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+body {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: "Sansation", sans-serif;
+    font-style: normal;
+    overflow-x: hidden;
+    letter-spacing: .5px;
+}
+
+header {
+    width: 100vw;
+    height: 10vh;
+    margin: 0;
+    padding: 0;
+    background-color: #1E293B;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 2vh;
+}
+
+.header-name {
+    font-size: 35px;
+    margin-left: 5vw;
+    color: #00D2D3;
+}
+
+.header-btn {
+    background-color: #00D2D3;
+    margin-right: 5vw;
+    width: 7%;
+    height: 37%;
+    text-align: center;
+    align-items: center;
+    color: #F5F5F5;
+    text-decoration: none;
+}
+
+.header-btn:hover {
+    color: #00A5A6;
+    cursor: pointer;
+}
+
+main {
+    width: 100vw;
+    height: 100vh;
+    background-color: #F5F7FA;
+    position: relative;
+    bottom: 2vh;
+
+}
+
+.grid {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1.1fr .9fr;
+    outline: 1px solid black;
+    grid-template-areas:
+        "a b"
+        "c c";
+}
+
+.block {
+    display: flex;
+}
+
+.a {
+    grid-area: a;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    font: bold;
+}
+
+.b {
+    grid-area: b;
+    display: flex;
+    background-color: burlywood;
+
+}
+
+.c {
+    grid-area: c;
+    display: flex;
+    width: 70%;
+    margin: 0 auto;
+    color: #475569;
+    position: relative;
+    right: 8.5vw;
+    top: 11vh;
+    line-height: 20px;
+}
+
+.a-name {
+    font-size: 4em;
+    font-weight: 600;
+}
+
+.a-btn {
+    background-color: #00D2D3;
+    width: 120px;
+    height: 30px;
+    align-self: center;
+    text-align: center;
+    margin: 0 auto;
+    line-height: 30px;
+    color: #FFFFFF;
+    font-size: 1.2em;
+    text-decoration: none;
+}
+
+.a-btn:hover {
+    cursor: pointer;
+    color: #00A5A6;
+}
